@@ -1,3 +1,4 @@
+
 ---
 title: Eneko Ciro Clemente
 first_name: Eneko Ciro
@@ -12,7 +13,7 @@ organizations:
     url: https://www.uzh.ch/en.html
   - name: Department of Business Administration
 
-bio: My research interests lie at the intersection of optimization, learning, and game theory. I study how algorithms should make decisions under uncertainty and strategic interaction, with applications in revenue management and assortment planning.
+bio: My research lies at the intersection of optimization, learning, and game theory. I study bilevel optimization and competition among learning algorithms, with applications in revenue management, assortment planning, and algorithmic collusion.
 
 profiles:
   - icon: at-symbol
@@ -88,6 +89,14 @@ draft: false
 <div class="news-item">
   <div class="news-year">2026</div>
   <div>
+    A preprint of <em>Herded Cats: Dynamic Assortment Planning in a Fierce Market</em>
+    is available <a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-1-36.pdf">here</a>.
+  </div>
+</div>
+
+<div class="news-item">
+  <div class="news-year">2026</div>
+  <div>
     <em>On Local Search in Bilevel Mixed-Integer Linear Programming</em>
     has been accepted for publication in <strong>Mathematical Programming</strong>.
   </div>
@@ -102,7 +111,6 @@ draft: false
 </div>
 
 </section>
-
 
 <section class="home-section">
 
@@ -122,17 +130,24 @@ in 2020 and an MSc in Applied Mathematics from
 in 2022.
 </p>
 
-<p>
-My research studies algorithmic decision-making in operations from both a micro and a macro perspective. At the micro level, I study how to model and solve complex decision problems involving uncertainty and hierarchical interactions. At the macro level, I study how algorithmic decision-makers interact and how these interactions shape market outcomes. On the methodology side, my research lies at the intersection of mathematical programming, learning, and game theory.
-</p>
+
+
+
+
 
 <p>
-Before starting my PhD, I worked in quantitative risk management at
+My research studies algorithmic decision-making in operations from both a micro and a macro perspective. At the micro level, I study decision-making under uncertainty and hierarchical interactions. At the macro level, I study how algorithmic decision-makers interact and how these interactions affect market outcomes, including the possibility of algorithmic collusion. My methodological interests lie at the intersection of mathematical programming, learning, and game theory. Ultimately, I want to design algorithms and mechanisms that ensure algorithmic decisions remain aligned with their intended objectives, both individually and collectively.
+</p>
+
+
+
+
+
+<p>
+Before my PhD, I gained industry experience at
 <a href="https://www.axpo.com/">Axpo</a>,
-machine learning at the
-<a href="https://www.snb.ch/">Swiss National Bank</a>,
-and consulting at
-<a href="https://www2.deloitte.com/">Deloitte</a>.
+the <a href="https://www.snb.ch/">Swiss National Bank</a>,
+and <a href="https://www2.deloitte.com/">Deloitte</a>.
 </p>
 
 </div>

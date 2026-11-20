@@ -1,7 +1,6 @@
+
 ---
-
 title: Publications
-
 ---
 
 <style>
@@ -118,6 +117,29 @@ Y. Hou, E.C. Clemente, and
 <section class="pub-section">
 
 <h2 class="pub-section-title">Working Papers</h2>
+
+<article class="pub-card">
+
+<h3 class="pub-title">Herded Cats: Dynamic Assortment Planning in a Fierce Market</h3>
+
+<p class="pub-authors">
+E.C. Clemente,
+<a href="https://scholar.google.com/citations?user=nM3-T30AAAAJ&hl=fr&oi=ao">O.A. Prokopyev</a>,
+and
+<a href="https://dii.uchile.cl/~dsaure/">D. Sauré</a>
+</p>
+
+<p class="pub-venue">
+Working paper · 2026
+</p>
+
+<p class="pub-links">
+<a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-1-36.pdf">PDF</a>
+&nbsp;·&nbsp;
+<a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-37-90.pdf">Electronic Companion</a>
+</p>
+
+</article>
 
 <article class="pub-card">
 
