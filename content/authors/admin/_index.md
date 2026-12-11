@@ -104,10 +104,11 @@ draft: false
 <div class="news-item">
   <div class="news-year">2025</div>
   <div>
-    <em>Saving Kermit: Dynamic Assortment Planning in a Boiling Market</em>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5243098"><em>Saving Kermit: Dynamic Assortment Planning in a Boiling Market</em></a>
     received <strong>Second Place in the 2025 Jeff McGill RMP Best Student Paper Prize</strong>.
   </div>
 </div>
+
 
 </section>
 
