@@ -89,15 +89,14 @@ draft: false
 <div class="news-item">
   <div class="news-year">2026</div>
   <div>
-    A preprint of <em>Herded Cats: Dynamic Assortment Planning in a Fierce Market</em>
-    is available <a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-1-36.pdf">here</a>.
+    New pre-print: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733098"><em>Herded Cats: Dynamic Assortment Planning in a Fierce Market</em></a>.
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-year">2026</div>
   <div>
-    <em>On Local Search in Bilevel Mixed-Integer Linear Programming</em>
+    <a href="https://link.springer.com/article/10.1007/s10107-026-02410-9"><em>On Local Search in Bilevel Mixed-Integer Linear Programming</em></a>
     has been accepted for publication in <strong>Mathematical Programming</strong>.
   </div>
 </div>

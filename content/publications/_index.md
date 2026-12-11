@@ -86,7 +86,7 @@ Accepted for publication in <em>Mathematical Programming</em> · 2026
 </p>
 
 <p class="pub-links">
-<a href="https://optimization-online.org/?p=30665">Read Paper</a>
+<a href="https://link.springer.com/article/10.1007/s10107-026-02410-9">Read Paper</a>
 &nbsp;·&nbsp;
 <a href="/publications/onlocalsearchbilevel/Local_Search_Bilevel_Optimization_Optimization_Online.pdf">PDF</a>
 </p>
@@ -134,6 +134,8 @@ Working paper · 2026
 </p>
 
 <p class="pub-links">
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733098">Read Paper</a>
+&nbsp;·&nbsp;
 <a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-1-36.pdf">PDF</a>
 &nbsp;·&nbsp;
 <a href="/publications/HerdedCats/Herded_Cats_Dynamic_Assortment_Planning_in_a_Fierce_Market-37-90.pdf">Electronic Companion</a>
